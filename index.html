@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="XRUL AI — teman berpikir dan asisten AI pribadi.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Xrul AI">
+  <link rel="apple-touch-icon" href="/icon.svg">
+  <title>Xrul AI — Chat Assistant</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">N</div><span>NALAR <b>AI</b></span></div>
+      <button class="new-chat" id="newChat">＋ Chat baru</button>
+      <div class="side-label">PERCAKAPAN</div>
+      <div class="history" id="history"><p class="empty-history">Belum ada percakapan</p></div>
+      <div class="side-bottom"><span class="status-dot"></span> Terhubung ke Coarena</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Buka menu">☰</button>
+        <div class="model-wrap">
+          <span class="model-caption">MODEL AI</span>
+          <select id="modelSelect" aria-label="Pilih model"><option value="">Memuat model...</option></select>
+        </div>
+        <button class="theme-btn" id="themeBtn" title="Ganti tema">☼</button>
+      </header>
+
+      <section class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✳</div>
+          <p class="eyebrow">RUANG IDE TANPA BATAS</p>
+          <h1>Ada yang bisa<br><span>gue bantu?</span></h1>
+          <p class="welcome-sub">Tanya apa aja. Mulai dari ide, belajar, sampai menyelesaikan pekerjaan.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Bantu gue bikin ide konten YouTube Shorts yang menarik."><span>✦</span> Ide konten kreatif</button>
+            <button class="suggestion" data-prompt="Jelaskan konsep teknologi AI dengan bahasa sederhana."><span>⌘</span> Belajar sesuatu</button>
+            <button class="suggestion" data-prompt="Bantu gue menyusun rencana proyek dari nol."><span>◫</span> Susun rencana proyek</button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <div class="composer-area">
+        <form class="composer" id="chatForm">
+          <textarea id="prompt" rows="1" placeholder="Ketik pesan lu di sini..." aria-label="Pesan untuk AI"></textarea>
+          <div class="composer-bottom">
+            <span class="hint">AI bisa saja membuat kesalahan. Periksa informasi penting.</span>
+            <button class="send-btn" id="sendBtn" type="submit" aria-label="Kirim pesan">↑</button>
+          </div>
+        </form>
+        <p class="footer-note">XRUL AI <span>•</span> Powered by Coarena</p>
+      </div>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
